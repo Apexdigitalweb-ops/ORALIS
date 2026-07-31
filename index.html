@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ORALIS PRECISION | Excelência Clínica Definida</title>
+  <meta name="description" content="Oralis Precision — A interseção entre engenharia clínica e hospitalidade odontológica de luxo. Precisão além do natural."/>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR — transparente, sem fundo branco, sem botões de ação
+     ============================================================ -->
+<nav class="navbar navbar--transparent" id="navbar">
+  <div class="navbar__inner">
+    <a class="navbar__logo" href="#">ORALIS PRECISION</a>
+
+    <div class="navbar__links">
+      <a href="#technology">Tecnologia</a>
+      <a href="#services">Serviços</a>
+      <a href="#cases">Casos</a>
+      <a href="#contact">Contato</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" id="home">
+
+    <!-- Dente SVG com parallax -->
+    <div class="hero__tooth-wrap" id="toothParallax">
+      <svg class="hero__tooth-svg" viewBox="0 0 320 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Sombra suave -->
+        <ellipse cx="160" cy="408" rx="80" ry="12" fill="rgba(0,56,190,0.08)"/>
+        <!-- Corpo principal do dente -->
+        <path d="
+          M 100 60
+          C 80 20, 40 10, 30 50
+          C 20 90, 50 130, 60 180
+          C 70 230, 65 290, 80 340
+          C 90 375, 110 395, 130 390
+          C 145 386, 155 360, 160 340
+          C 165 360, 175 386, 190 390
+          C 210 395, 230 375, 240 340
+          C 255 290, 250 230, 260 180
+          C 270 130, 300 90, 290 50
+          C 280 10, 240 20, 220 60
+          C 210 80, 185 90, 160 90
+          C 135 90, 110 80, 100 60 Z
+        "
+        fill="url(#toothGrad)"
+        stroke="rgba(0,56,190,0.12)"
+        stroke-width="1.5"
+        />
+        <!-- Reflexo de luz esquerdo -->
+        <path d="
+          M 108 75
+          C 95 50, 75 45, 68 72
+          C 62 95, 80 125, 90 160
+          C 98 140, 105 110, 108 75 Z
+        "
+        fill="rgba(255,255,255,0.55)"
+        />
+        <!-- Reflexo de luz central-topo -->
+        <path d="
+          M 140 92
+          C 148 82, 172 82, 180 92
+          C 175 98, 165 102, 160 102
+          C 155 102, 145 98, 140 92 Z
+        "
+        fill="rgba(255,255,255,0.45)"
+        />
+        <!-- Linha sutil que divide as duas raízes -->
+        <path d="M 160 310 L 160 388" stroke="rgba(0,56,190,0.08)" stroke-width="1"/>
+
+        <!-- Gradiente definição -->
+        <defs>
+          <linearGradient id="toothGrad" x1="30" y1="10" x2="290" y2="400" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="40%" stop-color="#f0effc"/>
+            <stop offset="100%" stop-color="#dde1ff"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <!-- Hero content -->
+    <div class="hero__content">
+      <div class="hero__text-wrap">
+
+        <!-- Headline -->
+        <h1 class="hero__title reveal">
+          O sorriso que<br/>
+          você <em>merece,</em><br/>
+          perfeito.
+        </h1>
+
+        <!-- Subtítulo -->
+        <p class="hero__subtitle reveal">
+          Engenharia CAD/CAM de 5 eixos. Porcelana artesanal. Resultado em 24h.<br/>
+          Cada milímetro calculado para durar décadas.
+        </p>
+
+        <!-- CTAs -->
+        <div class="hero__cta-group reveal">
+          <a href="#contact" class="btn btn--hero-primary">
+            <span class="material-symbols-outlined">calendar_month</span>
+            Agendar Avaliação Gratuita
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Floating metadata — mais espaçamento do título -->
+      <div class="hero__meta">
+        <div class="hero__meta-item">
+          <span class="hero__meta-label">Padrão Clínico</span>
+          <span class="hero__meta-value">99,7% de Precisão</span>
+        </div>
+        <div class="hero__divider"></div>
+        <div class="hero__meta-item">
+          <span class="hero__meta-label">Tecnologia</span>
+          <span class="hero__meta-value">CAD/CAM 5 Eixos</span>
+        </div>
+        <div class="hero__divider"></div>
+        <div class="hero__meta-item">
+          <span class="hero__meta-label">Prazo</span>
+          <span class="hero__meta-value">Ciclo Lab. 24h</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__decor"></div>
+  </section>
+
+  <!-- ============================================================
+       TECHNOLOGY SECTION
+       ============================================================ -->
+  <section class="technology" id="technology">
+    <div class="technology__watermark technology__watermark--top">DIGITAL</div>
+
+    <div class="container">
+      <!-- Header -->
+      <div class="technology__header">
+        <div class="technology__header-text reveal">
+          <h2>Engenharia de Precisão</h2>
+          <p>Nosso fluxo de trabalho digital em quatro etapas elimina o erro humano, garantindo que o seu trabalho dental encaixe perfeitamente na primeira vez, sempre.</p>
+        </div>
+      </div>
+
+      <!-- Steps Grid -->
+      <div class="technology__grid">
+
+        <!-- Step 01 -->
+        <div class="step-card reveal">
+          <div class="step-card__number">01</div>
+          <div class="step-card__body">
+            <div class="step-card__image">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv_jpl2roRuS4BsT6_uxA0Ppin6w4Qh_bs6A7Z43uV6ytt7PQAtHnyqbItkj2zef7gJvwrUeMEKmnsUedUXO9U5-ryoblBRE6o8avksle44Ldw2wpeG0OFFCXU4rF1IG-oFnFTHDV2KlYvewBnaOXXO7f84I2YbGDLQKIuHLdpTy-M8eKrqJoikOlOm339_N_2e9ANOiKZrROhwKL-e8rX47WFC5SFV3lz2F5P0JLWpkwCefXb1u69yA"
+                alt="Scanner intraoral de alta tecnologia emitindo laser azul."
+              />
+            </div>
+            <div class="step-card__top">
+              <h3 class="step-card__title">Escaneamento Digital</h3>
+            </div>
+            <p class="step-card__description">O escaneamento intraoral de alta resolução captura dentes, mordida e linha gengival com precisão digital em nível de mícron.</p>
+            <div class="step-card__phase">FASE DE ESCANEAMENTO</div>
+          </div>
+        </div>
+
+        <!-- Step 02 -->
+        <div class="step-card reveal">
+          <div class="step-card__number">02</div>
+          <div class="step-card__body">
+            <div class="step-card__image">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHW1grV-fzOlHNpdPlniwITcDUSmLxcurHpy0oOgty2NWfanxbvkFKhyjxNE9F5g1VMbRKhQ6ehb5LrGNLXH0pCSno76CjKclXjomWUnWjlgTe5ru093TKKv_MKq9QVnCtnSotgd3UoJRTC40pAJ8I2mEhyDB7WLRb-t-UglZd8dIKHTIiLDoBcWf7nhZ7VY3MPY0QgVMFl8E-e6Yk_gUnX3gRnkSzGPngmwRMOCvNERyXqUlLRKImog"
+                alt="Renderização 3D mostrando mapeamento digital dos dentes."
+              />
+            </div>
+            <div class="step-card__top">
+              <h3 class="step-card__title">Mapeamento de Encaixe</h3>
+            </div>
+            <p class="step-card__description">O planejamento digital define o formato ideal, alinhamento e pontos de contato antes de iniciar a produção.</p>
+            <div class="step-card__phase">FASE DE PLANEJAMENTO</div>
+          </div>
+        </div>
+
+        <!-- Step 03 -->
+        <div class="step-card reveal">
+          <div class="step-card__number">03</div>
+          <div class="step-card__body">
+            <div class="step-card__image">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZJwOh2-wzAPenZe-7NDt6ZDK93BP7iWrJWBjlrntBL6W0cT5ewlbB_8dVO0YkC2ZLLXtC53ciGOOE1AYhvh2CpolJ3-7NvRtByAytaPUpVpO0Ic3GxpDBX3NAN5qJwQfXzQObEkM_JnlcRcg_s0QeDpnHKzurmGPT5urODON1KoU-4IyUo1k32qeB12rOcqlVRF-58PFeE-8--g1Hj7IwBSAzy7yflqzQTasJ1v7_vO_uYzp99nPlRw"
+                alt="Fotografia macro de uma fresadora odontológica de alta velocidade."
+              />
+            </div>
+            <div class="step-card__top">
+              <h3 class="step-card__title">Fresagem de Precisão</h3>
+            </div>
+            <p class="step-card__description">A fresagem CAD/CAM de 5 eixos cria cada restauração com precisão em nível de mícron e acabamento suave e natural.</p>
+            <div class="step-card__phase">FASE DE FABRICAÇÃO</div>
+          </div>
+        </div>
+
+        <!-- Step 04 -->
+        <div class="step-card reveal">
+          <div class="step-card__number">04</div>
+          <div class="step-card__body">
+            <div class="step-card__image">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFe8nL2spxgvzzgbkvtG79Lu9RJZpqggVUBKSYUcgDx7JiIVVW3hNg06hquoTQy72f65ZIuMAKDCnXILbhbN8JoznkvTDXh7UfjCf-RavX6lUyBm_XBldRbhAjnjDiW6WtpAgYdTyrpYxtnzrjogtCRPaCQ2caTWB8b_V65GA29NoQNjbTH7In8HoQCbc1aEgECxJA_Lv-Xm4AUi6BDjLyZ15QozQHJcydA3tT9kdw5UafYva4T20u9w"
+                alt="Técnico odontológico segurando uma faceta cerâmica finalizada."
+              />
+            </div>
+            <div class="step-card__top">
+              <h3 class="step-card__title">Verificação</h3>
+            </div>
+            <p class="step-card__description">Cada peça é cuidadosamente inspecionada para garantir encaixe preciso, conforto, estabilidade e resultados duradouros.</p>
+            <div class="step-card__phase">FASE DE VERIFICAÇÃO</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="technology__watermark technology__watermark--bottom">CRAFT</div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES SECTION
+       ============================================================ -->
+  <section class="services" id="services">
+    <div class="services__header reveal">
+      <span class="services__eyebrow">Nossas Especializações</span>
+      <h2 class="services__title">Arte Clínica Redefinida</h2>
+    </div>
+
+    <div class="services__grid reveal">
+      <!-- Main card -->
+      <div class="service-card--main">
+        <img
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_g4mhhz6Msc9uzojMIaFDjUq58l0183nRt8tQsTqIy89Ezpd1kXWebi2AOxS9tMaZ-36YTN89pcw4YrQKbZpxa5xWHe_oqcDylMWNNphES1K2epqh6WH84ph-PZLi6QAA3QGdhwuf1v_GshNQYSZAjxkdyIP_5W3g8lfd4Rf1cBs66FaSauXsL2KseDOwQIteFeaKKJmy2BilCLTtLy7j5SCtFxOSQh8KezZDjZOKBkTf9CE_xthoaw"
+          alt="Implante dental premium em renderização 3D minimalista."
+        />
+        <div class="service-card--main__overlay">
+          <h3>Implantes Dentários</h3>
+          <p>Restaurações permanentes que parecem, sentem e funcionam como dentes naturais, projetadas com precisão cirúrgica.</p>
+        </div>
+      </div>
+
+      <!-- Side cards -->
+      <div class="services__side">
+        <div class="service-card--sm bg-secondary">
+          <h3>Facetas Artesanais</h3>
+          <p>Camadas de porcelana acabadas à mão que recriam a profundidade natural e reflexo de luz do esmalte real.</p>
+        </div>
+
+        <div class="service-card--sm bg-white">
+          <h3>Alinhamento Digital</h3>
+          <p>Sistemas de correção invisíveis mapeados com 100% de precisão digital para resultados eficientes e previsíveis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SVG clipPath definition for inverted border -->
+  <svg width="0" height="0" style="position: absolute; pointer-events: none;">
+    <defs>
+      <clipPath id="clip" clipPathUnits="objectBoundingBox">
+        <path d="M 0,0 H 0.9 A 0.1,0.1 0 0 1 1,0.1 V 0.7 A 0.1,0.1 0 0 1 0.9,0.8 H 0.8 A 0.1,0.1 0 0 0 0.7,0.9 V 0.9 A 0.1,0.1 0 0 1 0.6,1 H 0.1 A 0.1,0.1 0 0 1 0,0.9 V 0.4 A 0.1,0.1 0 0 1 0.1,0.3 H 0.2 A 0.1,0.1 0 0 0 0.3,0.2 V 0.1 A 0.1,0.1 0 0 1 0.4,0 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- ============================================================
+       PROOF SECTION
+       ============================================================ -->
+  <section class="proof" id="cases">
+
+    <!-- Header -->
+    <div class="proof__header reveal">
+      <h2 class="proof__title">A prova está na precisão.</h2>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="proof__stats-strip reveal">
+      <div class="proof__stat">
+        <span class="proof__stat-number">99.7%</span>
+        <span class="proof__stat-label">Precisão de Encaixe</span>
+      </div>
+      <div class="proof__stat-divider"></div>
+      <div class="proof__stat">
+        <span class="proof__stat-number">15k+</span>
+        <span class="proof__stat-label">Escaneamentos Digitais</span>
+      </div>
+      <div class="proof__stat-divider"></div>
+      <div class="proof__stat">
+        <span class="proof__stat-number">0.2mm</span>
+        <span class="proof__stat-label">Precisão de Margem</span>
+      </div>
+      <div class="proof__stat-divider"></div>
+      <div class="proof__stat">
+        <span class="proof__stat-number">24h</span>
+        <span class="proof__stat-label">Ciclo Lab. Completo</span>
+      </div>
+    </div>
+
+    <!-- Testimonial -->
+    <div class="proof__testimonial reveal">
+      <div class="proof__testimonial-inner">
+        <span class="proof__quote-mark">"</span>
+        <blockquote class="proof__quote-text">
+          O nível de detalhamento técnico da Oralis é impressionante. Minhas facetas não foram apenas feitas — foram projetadas para o meu rosto.
+        </blockquote>
+        <div class="proof__author">
+          <div class="proof__author-avatar">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQhsdi1_uDRJ8z_EFXw84V8Y7diLNE9wP7U3yunOZ2ElJJWgGS1BVQ2cPVOxG1LmrweIEQypsjaRGyVSLMfa1m_lplz3Dw3vhJ6Vocl7rRb4UaFfpHxMwJc0VFdnKwF6fyP31ft81JNlgzl817XvHbeaxIifd4eO2DFgPW0ahgQVBTqJSKuboJM8RzMlFZRajtnIIN3R3UWsC1QGFr9o3R1nR9N6P-H4HV0EAfX2ocZAPjfH_jWbk49w"
+              alt="Foto do depoimento da paciente."
+            />
+          </div>
+          <div>
+            <div class="proof__author-name">Elizabeth V.</div>
+            <div class="proof__author-role">Paciente de Restauração Estética</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proof__glow"></div>
+    <div class="proof__glow proof__glow--left"></div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+       ============================================================ -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+
+      <!-- Left info -->
+      <div class="contact__left reveal">
+        <h2>Visite o Laboratório.</h2>
+        <p>Experiencie nossa tecnologia clínica em primeira mão. Nossa unidade principal foi projetada para parecer mais com um hotel boutique do que uma clínica odontológica.</p>
+
+        <div class="contact__info-list">
+          <div class="contact__info-item">
+            <span class="material-symbols-outlined">location_on</span>
+            <div>
+              <h4>Unidade Principal — Londres</h4>
+              <p>42 Harley Street, Marylebone<br/>Londres, W1G 9PJ</p>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <span class="material-symbols-outlined">call</span>
+            <div>
+              <h4>Contato</h4>
+              <p>+44 (0) 20 7946 0123</p>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <span class="material-symbols-outlined">schedule</span>
+            <div>
+              <h4>Horário de Funcionamento</h4>
+              <p>Seg – Sex: 08:00 – 20:00<br/>Sáb: 09:00 – 16:00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: map + form -->
+      <div class="contact__right reveal">
+        <div class="contact__map-form">
+          <!-- Google Maps embed — Harley Street, Londres -->
+          <div class="contact__map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2482.630!2d-0.1476!3d51.5236!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761ad554c3af0f%3A0xa1c9f84f4cf0e7b6!2sHarley%20St%2C%20London!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+              width="100%"
+              height="100%"
+              style="border:0; border-radius:40px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localização Oralis Precision — Harley Street, Londres"
+            ></iframe>
+          </div>
+
+          <div class="contact__form-wrap">
+            <h3>Solicitar Consulta</h3>
+            <form class="contact__form" id="consultationForm">
+              <div class="form-group">
+                <label for="fullName">Nome Completo</label>
+                <input id="fullName" type="text" placeholder="Seu nome completo" required/>
+              </div>
+              <div class="form-group">
+                <label for="service">Serviço de Interesse</label>
+                <select id="service">
+                  <option>Implantes Dentários</option>
+                  <option>Facetas de Porcelana</option>
+                  <option>Alinhamento Invisível</option>
+                  <option>Design Digital do Sorriso</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="phone">Telefone / WhatsApp</label>
+                <input id="phone" type="tel" placeholder="(00) 00000-0000"/>
+              </div>
+              <button class="btn btn--cta btn--form" type="submit" id="submitBtn">Garantir Agendamento</button>
+              <p class="contact__form-disclaimer">Ao enviar, você concorda com nossa política de privacidade e termos de serviço.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER — sem footer__bottom
+     ============================================================ -->
+<footer class="footer">
+  <div class="footer__inner">
+
+    <!-- Brand -->
+    <div>
+      <div class="footer__brand-name">ORALIS PRECISION</div>
+      <p class="footer__brand-desc">A interseção entre engenharia clínica e hospitalidade odontológica de luxo.</p>
+      <div class="footer__socials">
+        <a class="footer__social-link" href="#" aria-label="Compartilhar">
+          <span class="material-symbols-outlined" style="font-size:1rem;">share</span>
+        </a>
+        <a class="footer__social-link" href="#" aria-label="Instagram">
+          <span class="material-symbols-outlined" style="font-size:1rem;">photo_camera</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Nav: Página -->
+    <div class="footer__nav-group">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="#home">Início</a></li>
+        <li><a href="#technology">Tecnologia</a></li>
+        <li><a href="#services">Serviços</a></li>
+        <li><a href="#cases">Casos</a></li>
+        <li><a href="#contact">Contato</a></li>
+      </ul>
+    </div>
+
+    <!-- Nav: Serviços -->
+    <div class="footer__nav-group">
+      <h4>Serviços</h4>
+      <ul>
+        <li><a href="#services">Implantes</a></li>
+        <li><a href="#services">Facetas</a></li>
+        <li><a href="#services">Orto Digital</a></li>
+        <li><a href="#services">Design do Sorriso</a></li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+
+<!-- Back to top -->
+<a class="back-to-top" href="#home" aria-label="Voltar ao topo">
+  <span class="material-symbols-outlined">north</span>
+</a>
+
+<!-- Script -->
+<script src="script.js"></script>
+</body>
+</html>
